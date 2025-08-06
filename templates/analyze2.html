@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Utilz</title>
+</head>
+<body>
+    {% if purpose == "Characters Count" %}
+        <h1>{{purpose}}</h1>
+        <p>
+            <h2>Text: {{old}}</h2><br>
+            <h1> Characters Count: {{analyzed_text}}</h1>
+        </p>
+    {% else %}
+        <h1>{{purpose}}</h1>
+        <p>
+            <h2>old text: {{old}}</h2><br>
+            <h1>Your Analyzed text: {{analyzed_text}}</h1>
+        </p>
+    {% endif %}
+</body>
+</html>
